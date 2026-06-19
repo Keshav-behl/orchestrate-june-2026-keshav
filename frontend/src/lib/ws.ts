@@ -5,7 +5,8 @@ export function connectClaimStream(
   onEvent: (event: StageEvent) => void,
   onClose?: () => void,
 ): () => void {
-  const wsUrl = `ws://${window.location.host}/api/claims/${claimId}/stream`;
+  const protocol = window.location.protocol === 'https:' ? 'wss' : 'ws';
+  const wsUrl = `${protocol}://${window.location.host}/api/claims/${claimId}/stream`;
   const ws = new WebSocket(wsUrl);
 
   ws.onmessage = (e) => {

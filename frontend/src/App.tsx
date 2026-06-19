@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom';
+import { HashRouter, Routes, Route, NavLink } from 'react-router-dom';
 import { Shield, BarChart2, Users, FileText } from 'lucide-react';
 import { ClaimSubmit } from './pages/ClaimSubmit';
 import { ClaimStatus } from './pages/ClaimStatus';
@@ -41,7 +41,7 @@ function NavBar() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <div className="min-h-screen bg-gray-50">
         <NavBar />
         <main>
@@ -54,6 +54,6 @@ export default function App() {
           </Routes>
         </main>
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
