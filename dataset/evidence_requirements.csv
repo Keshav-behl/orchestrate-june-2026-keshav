@@ -1,0 +1,26 @@
+claim_object,applies_to,minimum_image_evidence,notes
+car,dent or scratch,"wide shot of vehicle; close-up of the dented/scratched area; undamaged reference panel",Required for structural assessment
+car,crack,"wide shot of vehicle; close-up of crack; additional angle if near glass",Glass cracks require extra documentation
+car,glass damage,"wide shot of windshield; close-up of shatter pattern; interior view if possible",Safety-critical damage
+car,broken part,"wide shot; close-up of broken component; reference shot of undamaged side",
+car,missing part,"wide shot showing missing part location; close-up; reference of correct configuration",
+car,water damage,"wide shot; close-up of staining/corrosion; under-vehicle if applicable",
+car,stain,"wide shot; close-up of stained area",
+car,no damage,"wide shot of vehicle from multiple angles",Condition documentation
+car,unknown,"wide shot of vehicle",
+laptop,dent or scratch,"wide shot of laptop; close-up of damage; serial number or label visible",
+laptop,crack,"wide shot of laptop; close-up of cracked component; powered-on screen if display damage",
+laptop,broken part,"wide shot; close-up of broken component; serial number or label",
+laptop,missing part,"wide shot showing gap; close-up of missing component area; serial number",
+laptop,water damage,"wide shot; close-up of water damage indicators; serial number",
+laptop,stain,"wide shot; close-up of stain",
+laptop,glass damage,"wide shot; close-up of shattered display; serial number",
+laptop,no damage,"wide shot of laptop from multiple angles; serial number visible",
+laptop,unknown,"wide shot of laptop; serial number or label",
+package,packaging damage,"wide shot of package; close-up of damage; shipping label visible",
+package,dent or scratch,"wide shot; close-up of dented/scratched area; shipping label",
+package,water damage,"wide shot; close-up of water damage; shipping label; contents if exposed",
+package,missing part,"wide shot showing opened package; contents visible; shipping label",
+package,stain,"wide shot; close-up of stain; shipping label",
+package,no damage,"wide shot of package from multiple angles; shipping label",
+package,unknown,"wide shot of package; shipping label",

@@ -1,0 +1,11 @@
+user_id,image_paths,user_claim,claim_object
+U001,dataset/images/sample/car_dent_1.jpg;dataset/images/sample/car_dent_2.jpg,My car has a large dent on the front bumper from a collision with another vehicle in the parking lot,car
+U002,dataset/images/sample/laptop_screen_crack.jpg,The screen on my laptop is cracked and shattered. It happened when I dropped it.,laptop
+U003,dataset/images/sample/package_crush.jpg,My package arrived completely crushed and the contents are damaged beyond use,package
+U004,dataset/images/sample/car_ok_1.jpg;dataset/images/sample/car_ok_2.jpg,The car has no damage at all. I want to document its pristine condition for insurance purposes,car
+U005,dataset/images/sample/laptop_blur.jpg,My laptop has a scratch on the keyboard area from sliding off a desk,laptop
+U006,dataset/images/sample/car_scratch.jpg,My car has a deep scratch along the door panel. Someone must have keyed it in the parking lot,car
+U007,dataset/images/sample/phone_photo.jpg,My laptop screen is broken and cracked from a fall,laptop
+U008,dataset/images/sample/car_dent_1.jpg,There is a significant dent on the rear bumper of my car from a backing accident,car
+U009,dataset/images/sample/package_tear.jpg,The package seal is torn and some of the contents have spilled out during shipping,package
+U010,dataset/images/sample/car_dent_1.jpg,My car windshield is completely shattered from a rock hitting it on the highway,car

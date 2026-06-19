@@ -1,0 +1,11 @@
+user_id,past_claim_count,rejected_claim,last_90_days_claim_count,accept_claim,history_flags
+U001,3,0,1,3,
+U002,1,0,1,1,
+U003,2,0,1,2,
+U004,5,1,1,4,
+U005,0,0,0,0,
+U006,2,1,2,1,high_rejection_rate
+U007,10,5,4,3,fraud;previous_investigation
+U008,4,0,1,4,
+U009,1,0,1,1,
+U010,8,4,3,2,duplicate;watchlist

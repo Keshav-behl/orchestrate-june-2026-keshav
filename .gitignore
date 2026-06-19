@@ -1,0 +1,14 @@
+.cache/
+uploads/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+node_modules/
+*.DS_Store
+logs/
+evaluation/runs/
+/output.csv
+.pytest_cache/
